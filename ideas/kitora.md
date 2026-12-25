@@ -1,5 +1,7 @@
-# Kitora
+# Kitora : Your Everything Toolkit
 All-in-One Digital Utility & Productivity Platform. Everything you need, one platform.
+Supporting tagline:\
+"Everything you need. One place."
 
 ## Business model: Freemium + subscriptions + usage-based credits + business plans
 
@@ -25,12 +27,6 @@ Kitora eliminates this fragmentation.
 
 A user should be able to discover a tool, complete a task, and download the result without unnecessary registration or complexity.
 
-### Product positioning
-
-**Kitora — Your Everything Toolkit.**
-
-Supporting tagline:\
-"Everything you need. One place."
 
 ### Core principles
 
