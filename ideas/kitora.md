@@ -905,22 +905,3 @@ Conceptual architecture, not a deployment diagram.
 | API and browser extension    | P3       |
 
 Your existing URL-shortener implementation can be the first integrated product module rather than rebuilding that functionality from scratch.&#x20;
-
-## **One final decision: how should we build Kitora?**
-
-I would establish the foundation before writing individual tools. The following choice will determine the development architecture and rollout.
-
-**1. Architecture**
-
-Modular monolith — recommended; simpler to build and maintain
-
-Microservices — independently deployed services
-
-**2. Launch market**
-
-India first, global from day one
-
-Global-first launch
-
-India-only initially
-
