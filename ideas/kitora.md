@@ -905,3 +905,5 @@ Conceptual architecture, not a deployment diagram.
 | API and browser extension    | P3       |
 
 Your existing URL-shortener implementation can be the first integrated product module rather than rebuilding that functionality from scratch.&#x20;
+
+[icqr](https://tree.icqr.com/spring)
