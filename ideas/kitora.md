@@ -924,14 +924,3 @@ Global-first launch
 
 India-only initially
 
-**3. Development team**
-
-Solo developer
-
-Small team (2–5 developers)
-
-Larger team
-
-Finalize technical blueprint
-
-My default recommendation is a modular monolith, global-ready infrastructure, and an India-first commercial launch.
