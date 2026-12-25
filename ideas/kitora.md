@@ -1,9 +1,6 @@
-# Kitora — Complete Product Strategy
+# Kitora
+All-in-One Digital Utility & Productivity Platform. Everything you need, one platform.
 
-## Product category: All-in-One Digital Utility & Productivity Platform
-## Vision: Everything you need, one platform.
-## Primary audience: Everyone
-## Initial market: India, with global availability
 ## Business model: Freemium + subscriptions + usage-based credits + business plans
 
 ---
